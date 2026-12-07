@@ -1,0 +1,32 @@
+{
+  "name": "ttwebproject",
+  "version": "1.0.0",
+  "description": "TTWeb Playwright Automation Framework",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "cucumber-js",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "allure:serve": "allure serve allure-results"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "cucumber",
+    "allure"
+  ],
+  "author": "Vilas Hingane",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^22.15.30",
+    "allure-commandline": "^2.34.1",
+    "allure-cucumberjs": "^3.4.1",
+    "cucumber-html-reporter": "^5.0.2",
+    "playwright": "^1.54.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

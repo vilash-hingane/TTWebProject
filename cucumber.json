@@ -1,0 +1,36 @@
+{
+  "default": {
+    "tags": "@UserFlow or @SupervisorFlow",
+    "dryRun": false,
+    "timeout": 30000,
+
+    
+  
+    "paths": [
+      "TTWebApplication/FeatureFiles/**/*.feature"
+    ],
+    "require": [
+      "TTWebApplication/StepDefinition/**/*.ts",
+      "TTWebApplication/Support/**/*.ts"
+    ],
+  
+  
+
+
+    "requireModule": [
+      "ts-node/register"
+    ],
+
+    "formatOptions": {
+      "snippetInterface": "async-await"
+    },
+
+    "format": [
+      "progress-bar",
+      "allure-cucumberjs/reporter"
+    ],
+
+    "parallel": 0,
+    "retry": 0
+  }
+}
